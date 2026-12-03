@@ -19,7 +19,7 @@ interface ServiceApiSiswa {
     @GET("baca1Teman.php")
     suspend fun getSatuSiswa(@Query("id") id: Int): DataSiswa
 
-    @PUT("editTM.php/{id}")
+    @PUT("editTM.php")
     suspend fun editSatuSiswa(@Query("id") id:Int,@Body dataSiswa: DataSiswa):retrofit2.Response<Void>
 
     @DELETE("deleteTM.php/{id}")
